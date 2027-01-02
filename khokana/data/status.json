@@ -1,0 +1,142 @@
+{
+ "cycle_utc": "2027-01-02 18:08",
+ "started_utc": "2027-01-02 18:08",
+ "steps": [
+  {
+   "step": "stations",
+   "ok": true,
+   "note": "no station reported in time: past rain estimated",
+   "utc": "2027-01-02 18:08:00"
+  },
+  {
+   "step": "forecasts",
+   "ok": true,
+   "note": "4 of 4",
+   "utc": "2027-01-02 18:08:00"
+  },
+  {
+   "step": "models",
+   "ok": true,
+   "note": "5 of 5 versions ran",
+   "utc": "2027-01-02 18:08:00"
+  },
+  {
+   "step": "products",
+   "ok": true,
+   "note": "",
+   "utc": "2027-01-02 18:08:00"
+  }
+ ],
+ "stations": {},
+ "forecasts": {
+  "ECMWF": {
+   "ok": true,
+   "issued_utc": "2027-01-02 18:08",
+   "points": 9,
+   "ends_utc": "2027-01-05 18:00",
+   "info": {
+    "api": "forecast",
+    "model": "ecmwf_ifs025",
+    "run_utc": null,
+    "attribution": "Weather data by Open-Meteo.com (CC BY 4.0)"
+   }
+  },
+  "GFS": {
+   "ok": true,
+   "issued_utc": "2027-01-02 18:08",
+   "points": 30,
+   "ends_utc": "2027-01-05 18:00",
+   "info": {
+    "api": "forecast",
+    "model": "gfs_seamless",
+    "run_utc": null,
+    "attribution": "Weather data by Open-Meteo.com (CC BY 4.0)"
+   }
+  },
+  "ICON": {
+   "ok": true,
+   "issued_utc": "2027-01-02 18:08",
+   "points": 25,
+   "ends_utc": "2027-01-05 18:00",
+   "info": {
+    "api": "forecast",
+    "model": "icon_seamless",
+    "run_utc": null,
+    "attribution": "Weather data by Open-Meteo.com (CC BY 4.0)"
+   }
+  },
+  "alertnepal": {
+   "ok": true,
+   "issued_utc": "2027-01-02 18:08",
+   "points": 1,
+   "ends_utc": "2027-01-12 17:15",
+   "info": {
+    "times": "UTC",
+    "attribution": "Station data and forecast: alertnepal.online"
+   }
+  }
+ },
+ "versions": {
+  "ECMWF": {
+   "ok": true,
+   "seconds": 11.5,
+   "error": null,
+   "log": "/home/richapokhrel/roshi-forecast/places/khokana/cycles/20270102T1808Z/ecmwf/run.log"
+  },
+  "GFS": {
+   "ok": true,
+   "seconds": 10.7,
+   "error": null,
+   "log": "/home/richapokhrel/roshi-forecast/places/khokana/cycles/20270102T1808Z/gfs/run.log"
+  },
+  "ICON": {
+   "ok": true,
+   "seconds": 10.5,
+   "error": null,
+   "log": "/home/richapokhrel/roshi-forecast/places/khokana/cycles/20270102T1808Z/icon/run.log"
+  },
+  "alertnepal": {
+   "ok": true,
+   "seconds": 11.0,
+   "error": null,
+   "log": "/home/richapokhrel/roshi-forecast/places/khokana/cycles/20270102T1808Z/alertnepal/run.log"
+  },
+  "No more rain": {
+   "ok": true,
+   "seconds": 10.4,
+   "error": null,
+   "log": "/home/richapokhrel/roshi-forecast/places/khokana/cycles/20270102T1808Z/no_more_rain/run.log"
+  }
+ },
+ "areas": {
+  "Whole basin": {
+   "ok": true,
+   "dir": "/home/richapokhrel/roshi-forecast/places/khokana/cycles/20270102T1808Z/ecmwf/areas/whole_basin",
+   "basin": true,
+   "seconds": 9.4,
+   "boxes": 1
+  }
+ },
+ "ok": true,
+ "t_obs_utc": "2027-01-02 18:00",
+ "stations_reporting": [],
+ "run_start_utc": "2027-01-02 06:00",
+ "run_end_utc": "2027-01-05 18:00",
+ "restart_from": "state_20270102T0600Z.npz",
+ "states_kept": [
+  "2027-01-02 07:00",
+  "2027-01-02 08:00",
+  "2027-01-02 09:00",
+  "2027-01-02 10:00",
+  "2027-01-02 11:00",
+  "2027-01-02 12:00",
+  "2027-01-02 13:00",
+  "2027-01-02 14:00",
+  "2027-01-02 15:00",
+  "2027-01-02 16:00",
+  "2027-01-02 17:00",
+  "2027-01-02 18:00"
+ ],
+ "seconds": 27.7,
+ "finished_utc": "2027-01-02 18:08"
+}
